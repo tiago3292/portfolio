@@ -13,11 +13,19 @@
 @theme {
   --font-nyxerin: "nyxerin", sans-serif;
   --font-space-mono: "space-mono", monospace;
+  /*--text-rem: calc(--value(float) + 0.0rem);*/
+  --text-big: 6vw;
+  --text-small: 1.1vw;
 }
 
 @utility text-stroke-* {
   -webkit-text-stroke-width: calc(--value(integer) * 1px);
   -webkit-text-stroke-color: --value(--color-*);
+}
+
+@utility text-flip {
+  writing-mode:vertical-rl;
+  rotate:180deg;
 }
 
 body {
