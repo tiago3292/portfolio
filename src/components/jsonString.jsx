@@ -2,7 +2,7 @@ const jsonString = `"desenvolvedor" : {
     "nome" : "Tiago José dos Santos",
     "idade" : "34 anos",
     "cidade" : "São Paulo",
-    "ingês" : "Avançando",
+    "inglês" : "Avançando",
     "ensino" : {
         "Superior em ADS" : "Cursando",
         "Superior em MKT" : "Concluído"
