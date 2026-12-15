@@ -2,8 +2,9 @@ import { useState, useEffect } from "react";
 import Navbar from "../components/NavBar";
 import tsLogo from "../assets/ts.svg"
 import selfie from "../assets/selfie.png"
-import jsonString from "../components/jsonString";
-import aboutMe from "../components/aboutMe";
+import jsonString from "../components/JsonString";
+import aboutMe from "../components/AboutMe";
+import StackCard from "../components/StackCard";
 
 function PortfolioPage() {
     return (
@@ -19,7 +20,7 @@ function PortfolioPage() {
                     </h1>
                     <p class="text-small">
                         Desenvolvedor full-stack, designer gráfico e analista de marketing.<br />
-                        Eu crio soluções que atendem demanda, comunicam e <strong className="text-orange-600">funcionam.</strong>
+                        Eu crio soluções que criam demanda, comunicam e <strong className="text-orange-600">funcionam.</strong>
                     </p>
                     </div>
 
@@ -55,10 +56,23 @@ function PortfolioPage() {
 
             <section class="flex flex-col">
                 <h2 id="stack" class="flex justify-center font-nyxerin border-y border-zinc-500 pt-3 text-transparent text-stroke-1 text-stroke-zinc-500 text-8xl">Stack</h2>
-                <div class="flex justify-center">
-                    <img src='/src/assets/antigravity.svg' width={50} />
-                    <img src='/src/assets/arch.svg' width={50} />
-                    <img src='/src/assets/SQLAlchemy.svg' width={100} />
+                <div class="grid grid-flow-col grid-rows-2 gap-15 justify-center py-15">
+                    <StackCard svg={'antigravity'} />
+                    <StackCard svg={'claude'} />
+                    <StackCard svg={'Docker'} />
+                    <StackCard svg={'FastAPI'} />
+                    <StackCard svg={'Flask'} />
+                    <StackCard svg={'Gemini'} />
+                    <StackCard svg={'Github Actions'} />
+                    <StackCard svg={'Github'} />
+                    <StackCard svg={'HTML5'} />
+                    <StackCard svg={'JavaScript'} />
+                    <StackCard svg={'Jinja2'} />
+                    <StackCard svg={'Linux'} />
+                    <StackCard svg={'PostgreSQL'} />
+                    <StackCard svg={'React'} />
+                    <StackCard svg={'SQLAlchemy'} />
+                    <StackCard svg={'SQLite'} />
                 </div>
             </section>
             
