@@ -6,7 +6,7 @@ export default function NavBar() {
             <img src={tsLogo} width={30} class="absolute left-0 ml-3" />
             <a href="#sobre" class="px-20 hover:text-orange-600 transition-colors">Sobre</a>
             <a href="#stack" class="px-20 hover:text-orange-600 transition-colors">Stack</a>
-            <a class="px-20 hover:text-orange-600 transition-colors">Projetos</a>
+            <a href="#projetos" class="px-20 hover:text-orange-600 transition-colors">Projetos</a>
             <a class="px-20 hover:text-orange-600 transition-colors">contato</a>
         </nav>
     )
