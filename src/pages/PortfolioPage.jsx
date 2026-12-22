@@ -20,7 +20,7 @@ function PortfolioPage() {
                         <h1 className="font-nyxerin text-big/30 text-transparent text-stroke-1 text-stroke-orange-600">
                             <span className="text-orange-600">//</span>Códigos,<br />métricas,<br />gráficos.
                         </h1>
-                        <p className="text-2xl">
+                        <p className="text-[1.3rem]">
                             Desenvolvedor full-stack, designer gráfico e analista de marketing.<br />
                             Eu crio soluções que geram demanda, comunicam e <strong className="text-orange-600">funcionam.</strong>
                         </p>
@@ -62,8 +62,8 @@ function PortfolioPage() {
             <section id="stack" className="flex flex-col border-b border-zinc-500">
                 <h2 className="flex justify-center font-nyxerin border-y border-zinc-500 pt-3 text-transparent text-stroke-1 text-stroke-zinc-500 text-8xl">Stack</h2>
                 <div className="grid grid-flow-col lg:grid-rows-2 sm:grid-rows-3 gap-15 justify-center py-15">
-                    <StackCard svg={'antigravity'} />
-                    <StackCard svg={'claude'} />
+                    <StackCard svg={'Antigravity'} />
+                    <StackCard svg={'Claude'} />
                     <StackCard svg={'Docker'} />
                     <StackCard svg={'FastAPI'} />
                     <StackCard svg={'Flask'} />
@@ -88,9 +88,16 @@ function PortfolioPage() {
                 <div className="flex items-center justify-center shrink-0 border-r border-zinc-500 pl-2 pr-4 py-4">
                     <h2 id="projetos" className="text-flip whitespace-nowrap font-nyxerin text-transparent text-stroke-1 text-stroke-zinc-500 text-6xl">Projetos</h2>
                 </div>
-                <div className="shink-0 flex-col w-full">
-                    <RepoFull />
-                    <RepoMini />
+                <div className="flex flex-col w-full">
+                    <div>
+                        <RepoFull />
+                    </div>
+                    <div className="flex">
+                        <div className="flex items-center border-r border-b border-zinc-500">
+                            <p className="font-black uppercase text-4xl p-5">Outros<img src="/src/assets/icons/sign.svg" width={32} height={32} className="inline-block pl-2 pb-1" /><br/>projetos</p>
+                        </div>
+                        <RepoMini />
+                    </div>
                 </div>
             </section>
         </div>

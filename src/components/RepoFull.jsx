@@ -12,7 +12,7 @@ export default function RepoFull() {
     const listRepos = RepoList.map(repo =>
         
         repo.type === "full" && (
-            <li key={repo.id} onClick={() => toggleDropdown(repo.id)} className="flex lex-col py-2 border-b border-zinc-500 cursor-pointer">     
+            <li key={repo.id} onClick={() => toggleDropdown(repo.id)} className="flex shrink-0 w-full flex-col py-2 border-b border-zinc-500 hover:bg-zinc-900 cursor-pointer">     
                 <div className="flex pl-5">
                     {openIndex === repo.id ? (
                     <img src="/src/assets/icons/sign.svg" width={40} height={40} className="-rotate-90" />
@@ -35,10 +35,10 @@ export default function RepoFull() {
                             
                             <div className='flex pt-3'>
                                 <div className='flex flex-col justify-center pr-5'>
-                                    <a href={repo.live} target="_blank" className='bg-orange-600 px-6 py-2 text-zinc-950 [clip-path:polygon(13px_0,100%_0,100%_calc(100%-13px),calc(100%-13px)_100%,0_100%,0_13px)]'>Live App</a>
+                                    <a href={repo.live} target="_blank" className='bg-orange-600 hover:bg-zinc-300 px-6 py-2 text-zinc-950 [clip-path:polygon(13px_0,100%_0,100%_calc(100%-13px),calc(100%-13px)_100%,0_100%,0_13px)]'>Live App</a>
                                 </div>
                                 <div className='flex justify-center'>
-                                    <a href={repo.github} target="_blank" className='bg-orange-600 px-6 py-2 text-zinc-950 [clip-path:polygon(13px_0,100%_0,100%_calc(100%-13px),calc(100%-13px)_100%,0_100%,0_13px)]'>Github</a>
+                                    <a href={repo.github} target="_blank" className='bg-orange-600 hover:bg-zinc-300 px-6 py-2 text-zinc-950 [clip-path:polygon(13px_0,100%_0,100%_calc(100%-13px),calc(100%-13px)_100%,0_100%,0_13px)]'>Github</a>
                                 </div>
                             </div>
 

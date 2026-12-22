@@ -33,7 +33,7 @@ const RepoList = [
         id: 3,
         type: "mini",
         title: "Blog API",
-        about: "Uma simples API CRUD para um blog",
+        about: "Uma simples API CRUD para um blog feito em Python",
         github: "https://github.com/tiago3292/blog-api"
     },
     {

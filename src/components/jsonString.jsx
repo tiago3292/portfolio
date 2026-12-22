@@ -9,7 +9,7 @@ const jsonString = `"desenvolvedor" : {
     },
     "experiência" : {
         "designer gráfico" : "5 anos",
-        "analista de MKT": "2 anos",
+        "analista de MKT" : "2 anos",
         "WebDev" : "projetos próprios"
     }
 }`;
