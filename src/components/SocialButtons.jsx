@@ -8,7 +8,7 @@ export default function SocialButtons(){
     ]
 
     const listButtons = socials.map(social =>
-        <a href={social.url} target="_blank" className="flex items-center border border-zinc-500 hover:border-orange-600 hover:text-orange-600 transition-colors mx-8 p-3">
+        <a key={social.name} href={social.url} target="_blank" className="flex items-center border dark:border-zinc-500 border-zinc-900 hover:border-orange-600 hover:text-orange-600 transition-colors mx-8 p-3">
             <img src={"/src/assets/icons/" + social.name + ".svg"} width={30} />
             <p className="text-lg font-black uppercase pl-3">{social.name}</p>
         </a>
