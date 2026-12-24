@@ -1,12 +1,12 @@
 import { useState } from "react";
 
-import Navbar from "../components/NavBar";
-import jsonString from "../components/JsonString";
-import aboutMe from "../components/AboutMe";
-import StackCards from "../components/StackCards";
-import RepoFull from "../components/RepoFull";
-import RepoMini from "../components/RepoMini";
-import SocialButtons from "../components/SocialButtons";
+import NavBar from "/src/components/NavBar"
+import jsonString from "/src/components/JsonString";
+import aboutMe from "/src/components/AboutMe";
+import StackCards from "/src/components/StackCards";
+import RepoFull from "/src/components/RepoFull";
+import RepoMini from "/src/components/RepoMini";
+import SocialButtons from "/src/components/SocialButtons";
 
 function PortfolioPage() {
 
@@ -27,7 +27,7 @@ function PortfolioPage() {
                 </div>
             </button>
 
-            <Navbar />
+            <NavBar />
 
             {/* === Hero Page === */}
             <section id="inicio" className="flex flex-col h-dvh">
