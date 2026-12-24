@@ -1,8 +1,8 @@
 import { useState } from "react";
 
 import NavBar from "/src/components/NavBar"
-import jsonString from "/src/components/JsonString";
-import aboutMe from "/src/components/AboutMe";
+import jsonString from "/src/components/jsonString";
+import aboutMe from "/src/components/aboutMe";
 import StackCards from "/src/components/StackCards";
 import RepoFull from "/src/components/RepoFull";
 import RepoMini from "/src/components/RepoMini";
