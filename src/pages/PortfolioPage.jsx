@@ -20,9 +20,9 @@ function PortfolioPage() {
             <button onClick={() => {theme === "" ? (setTheme("dark")) : (setTheme(""))}} className="fixed right-10 xl:right-10 top-1.5 z-3 cursor-pointer">
                 <div className="bg-orange-600 hover:bg-orange-500 transition-colors p-2">
                     {theme === "" ? (
-                        <img src="/src/assets/icons/Moon.svg" width={23} />
+                        <img src="./src/assets/icons/Moon.svg" width={23} />
                     ) : (
-                        <img src="/src/assets/icons/Sun.svg" width={23} />
+                        <img src="./src/assets/icons/Sun.svg" width={23} />
                     )}
                 </div>
             </button>
