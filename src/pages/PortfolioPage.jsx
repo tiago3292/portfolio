@@ -8,6 +8,8 @@ import RepoFull from "/src/components/RepoFull";
 import RepoMini from "/src/components/RepoMini";
 import SocialButtons from "/src/components/SocialButtons";
 
+import imports from "/src/assets/imports";
+
 function PortfolioPage() {
 
     const [theme, setTheme] = useState("");
@@ -20,9 +22,9 @@ function PortfolioPage() {
             <button onClick={() => {theme === "" ? (setTheme("dark")) : (setTheme(""))}} className="fixed right-10 xl:right-10 top-1.5 z-3 cursor-pointer">
                 <div className="bg-orange-600 hover:bg-orange-500 transition-colors p-2">
                     {theme === "" ? (
-                        <img src="./src/assets/icons/Moon.svg" width={23} />
+                        <img src={imports.icons.moon} width={23} className="src-[url('/src/assets/icons/Moon.svg')]" />
                     ) : (
-                        <img src="./src/assets/icons/Sun.svg" width={23} />
+                        <img src={imports.icons.sun} width={23} />
                     )}
                 </div>
             </button>
@@ -42,11 +44,11 @@ function PortfolioPage() {
                             Eu crio soluções que geram demanda, comunicam e <strong className="text-orange-600">funcionam.</strong>
                         </p>
                         <div className="flex justify-center mt-10 xl:hidden">
-                            <img src="/src/assets/ts.svg" width={100} className="animate-pulse" />
+                            <img src={imports.assets.tsLogo} width={100} className="animate-pulse" />
                         </div>
                     </div>
                     <div className="hidden xl:flex items-center justify-center px-10 w-2/5">
-                        <img src="/src/assets/ts.svg" width={400} className="animate-pulse" />
+                        <img src={imports.assets.tsLogo} width={400} className="animate-pulse" />
                     </div>
                 </div>
                 <a id="sobre" href="#sobre" className="flex shrink-0 justify-center items-center border-t border-b dark:border-zinc-500 border-zinc-900 font-black uppercase py-3 hover:text-orange-600 transition-colors">
@@ -61,7 +63,7 @@ function PortfolioPage() {
                 </div>
                 <div className="justify-center shrink-0 xl:border-r dark:border-zinc-500 border-zinc-900 p-8">
                     <div className="flex justify-center">
-                        <img src="/src/assets/selfie.png" className="flex h-50 md:h-80 xl:h-110 xl:w-77 object-scale-down border-y-2 border-l-2 border-orange-600 p-1"></img>
+                        <img src={imports.assets.selfie} className="flex h-50 md:h-80 xl:h-110 xl:w-77 object-scale-down border-y-2 border-l-2 border-orange-600 p-1"></img>
                         <pre className="text-[8px] md:text-[13px] xl:text-[17px] border-2 font-extralight border-orange-600 p-2 xl:p-5 w-80 xl:w-98">
                         {jsonString}
                         </pre>
@@ -91,7 +93,7 @@ function PortfolioPage() {
                     </div>
                     <div className="flex">
                         <div className="hidden xl:flex items-center border-b dark:border-zinc-500 border-zinc-900">
-                            <p className="font-black uppercase text-4xl p-5">Outros<img src="/src/assets/icons/sign.svg" width={32} height={32} className="inline-block pl-2 pb-1" /><br/>projetos</p>
+                            <p className="font-black uppercase text-4xl p-5">Outros<img src={imports.icons.sign} width={32} height={32} className="inline-block pl-2 pb-1" /><br/>projetos</p>
                         </div>
                         <RepoMini />
                     </div>

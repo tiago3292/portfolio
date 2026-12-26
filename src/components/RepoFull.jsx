@@ -1,6 +1,7 @@
 import { useState } from 'react';
 
 import RepoList from './RepoList';
+import imports from "/src/assets/imports";
 
 export default function RepoFull() {
     const [openIndex, setOpenIndex] = useState(null);
@@ -15,13 +16,13 @@ export default function RepoFull() {
             <li key={repo.id} onClick={() => toggleDropdown(repo.id)} className="flex shrink-0 w-full flex-col py-2 border-b border-l xl:border-l-0 dark:border-zinc-500 border-zinc-900 dark:hover:bg-zinc-900 hover:bg-zinc-200 cursor-pointer">     
                 <div className="flex pl-5">
                     {openIndex === repo.id ? (
-                    <img src="/src/assets/icons/sign.svg" width={40} height={40} className="-rotate-90" />
+                    <img src={imports.icons.sign} width={40} height={40} className="-rotate-90" />
                     ) : (
-                    <img src="/src/assets/icons/sign.svg" width={40} height={40} />
+                    <img src={imports.icons.sign} width={40} height={40} />
                     )
                     }
                     <div className="flex w-full justify-between items-center">
-                        <h2 className="pl-5 hover:pl-10 text-[7vw]/15 xl:text-[5vw]/25 font-black uppercase hover:text-orange-600 transition">{repo.title}</h2>
+                        <h2 className="pl-5 hover:pl-10 text-[7vw]/15 xl:text-[4vw]/25 font-black uppercase hover:text-orange-600 transition">{repo.title}</h2>
                         <p className="pr-12 font-bold hidden xl:flex">{repo.about}</p>
                     </div>
                 </div>
