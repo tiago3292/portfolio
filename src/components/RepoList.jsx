@@ -8,7 +8,7 @@ const RepoList = [
         about: "App de finanças completo com autenticação de usuário",
         text: "Aplicativo de finanças pessoais. Registre seus gastos e ganhos para ter um controle organizado da sua renda. Desenvolvido como o sétimo projeto de um desafio de desenvolvimento de 12 meses, com foco em conceitos avançados de React e Python. O projeto também possui uma versão mobile (iOS e Android), feita com React Native e Expo, que consome a mesma API. Ela foi desenvolvida como um desafio pessoal de aprendizado em desenvolvimento mobile.",
         screenshot: imports.assets.flux,
-        live: "https://flux-sigma-bice-93.vercel.app",
+        live: "https://github.com/tiago3292/flux/tree/main#comece-aqui",
         github: "https://github.com/tiago3292/kroma"
     },
     {
